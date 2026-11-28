@@ -1,0 +1,1344 @@
+{
+    "generatedAt":  "2026-11-28T01:51:15.2081985Z",
+    "source":  {
+                   "owner":  "jiraiya78",
+                   "repo":  "maa-autolisp",
+                   "branch":  "main",
+                   "path":  "AutoLispLoader"
+               },
+    "plugin":  {
+                   "name":  "AutoLISP Loader",
+                   "version":  "1.0.0",
+                   "downloadUrl":  "#download-plugin",
+                   "releaseNotes":  "Library manager for AutoCAD — load, activate, and sync LISP routines."
+               },
+    "scripts":  [
+                    {
+                        "file":  "AreaM.lsp",
+                        "version":  "1.0",
+                        "description":  "Calculates the total area of selected closed curves",
+                        "commands":  [
+                                         "C:AREAM"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/AreaM.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/AreaM.lsp"
+                    },
+                    {
+                        "file":  "areatable.lsp",
+                        "version":  "1.0",
+                        "description":  "Builds a table of room number, type, and area from",
+                        "commands":  [
+                                         "C:NUMBER_TYPE_AREA_2_TABLE"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/areatable.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/areatable.lsp"
+                    },
+                    {
+                        "file":  "AssignData GetData1.1.LSP",
+                        "version":  "1.1",
+                        "description":  "Assigns LDATA to entities with optional text labels; GetData",
+                        "commands":  [
+                                         "C:ASSIGNDATA",
+                                         "C:GETDATA"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/AssignData GetData1.1.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/AssignData GetData1.1.LSP"
+                    },
+                    {
+                        "file":  "AttnSyncAll.lsp",
+                        "version":  "1.0",
+                        "description":  "Synchronizes attributes for every attributed block in the",
+                        "commands":  [
+                                         "C:SYNCALLATTS"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/AttnSyncAll.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/AttnSyncAll.lsp"
+                    },
+                    {
+                        "file":  "BasicDraftingLISP.LSP",
+                        "version":  "1.0",
+                        "description":  "Collection of drafting utilities: draw order, tilemode toggle,",
+                        "commands":  [
+                                         "C:EE",
+                                         "C:BF",
+                                         "C:BB",
+                                         "C:CS",
+                                         "C:QQ",
+                                         "C:CTAL",
+                                         "C:FLAT",
+                                         "C:GOTO",
+                                         "C:LV",
+                                         "C:QS",
+                                         "C:SQ",
+                                         "C:ZAL",
+                                         "C:SELHAT",
+                                         "C:SELDIM",
+                                         "C:BINDA",
+                                         "C:H",
+                                         "C:CPS",
+                                         "C:SS",
+                                         "C:RED",
+                                         "C:REC",
+                                         "C:ZW",
+                                         "C:BC",
+                                         "C:BX",
+                                         "C:BE",
+                                         "C:PURGEALL"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/BasicDraftingLISP.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/BasicDraftingLISP.LSP"
+                    },
+                    {
+                        "file":  "BatchPageSetup.lsp",
+                        "version":  "2.2",
+                        "description":  "Batch-assigns a page setup from a template/source drawing",
+                        "commands":  [
+                                         "C:BPSA"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/BatchPageSetup.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/BatchPageSetup.lsp"
+                    },
+                    {
+                        "file":  "BatchRedefineBlock.lsp",
+                        "version":  "1.0",
+                        "description":  "Batch-redefines block definitions from source drawings with",
+                        "commands":  [
+                                         "C:UPDATEBLOCK",
+                                         "C:REDEFINEBLOCKS"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/BatchRedefineBlock.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/BatchRedefineBlock.lsp"
+                    },
+                    {
+                        "file":  "BatchXrefReplacer.lsp",
+                        "version":  "6.4",
+                        "description":  "Batch replaces and renames Xref definitions in closed",
+                        "commands":  [
+                                         "C:BATCHXREFREPLACER"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/BatchXrefReplacer.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/BatchXrefReplacer.lsp"
+                    },
+                    {
+                        "file":  "BlockAndEntitiesColor.lsp",
+                        "version":  "1.7",
+                        "description":  "Changes colors of selected entities and block contents,",
+                        "commands":  [
+                                         "C:CBEC"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/BlockAndEntitiesColor.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/BlockAndEntitiesColor.lsp"
+                    },
+                    {
+                        "file":  "BlockCountTable.lsp",
+                        "version":  "1.3",
+                        "description":  "Generates a table of selected blocks with preview, name,",
+                        "commands":  [
+                                         "C:BLKTABLE"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/BlockCountTable.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/BlockCountTable.lsp"
+                    },
+                    {
+                        "file":  "BlocksDimSequence.lsp",
+                        "version":  "1.0",
+                        "description":  "Draws aligned dimensions between insertion points of",
+                        "commands":  [
+                                         "C:BDS"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/BlocksDimSequence.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/BlocksDimSequence.lsp"
+                    },
+                    {
+                        "file":  "bringto.LSP",
+                        "version":  "1.0",
+                        "description":  "Bring selected objects to front (BF) or send them",
+                        "commands":  [
+                                         "C:BF",
+                                         "C:BB"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/bringto.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/bringto.LSP"
+                    },
+                    {
+                        "file":  "ChangeCase.lsp",
+                        "version":  "1.0",
+                        "description":  "Converts selected TEXT, MTEXT, or block attributes",
+                        "commands":  [
+                                         "C:TCASE"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/ChangeCase.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ChangeCase.lsp"
+                    },
+                    {
+                        "file":  "ChangeColor.lsp",
+                        "version":  "1.0",
+                        "description":  "Changes an entity\u0027s color by ACI index, temporarily",
+                        "commands":  [
+                                         "C:CHGENTCOLOR"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/ChangeColor.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ChangeColor.lsp"
+                    },
+                    {
+                        "file":  "ChangeDimColor.lsp",
+                        "version":  "1.0",
+                        "description":  "Changes dimension text color inside blocks and nested",
+                        "commands":  [
+                                         "C:CHDIMCOL"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/ChangeDimColor.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ChangeDimColor.lsp"
+                    },
+                    {
+                        "file":  "ChangeHatchColor.lsp",
+                        "version":  "1.0",
+                        "description":  "Changes all hatch colors in the drawing and nested",
+                        "commands":  [
+                                         "C:CHC"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/ChangeHatchColor.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ChangeHatchColor.lsp"
+                    },
+                    {
+                        "file":  "ChangeMtextWidth.lsp",
+                        "version":  "1.0",
+                        "description":  "Forces a new width factor on selected MTEXT by stripping",
+                        "commands":  [
+                                         "C:CHMTEXTWIDTH"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/ChangeMtextWidth.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ChangeMtextWidth.lsp"
+                    },
+                    {
+                        "file":  "ChangeTileMode.lsp",
+                        "version":  "1.0",
+                        "description":  "Toggles between model space and the current layout",
+                        "commands":  [
+                                         "C:CS"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/ChangeTileMode.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ChangeTileMode.lsp"
+                    },
+                    {
+                        "file":  "Circular Wipeout.lsp",
+                        "version":  "1.0",
+                        "description":  "Converts a selected circle into a 64-sided wipeout",
+                        "commands":  [
+                                         "C:CW"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/Circular Wipeout.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Circular Wipeout.lsp"
+                    },
+                    {
+                        "file":  "closewithoutsave.LSP",
+                        "version":  "1.0",
+                        "description":  "Closes the current drawing without saving changes.",
+                        "commands":  [
+                                         "C:QQ"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/closewithoutsave.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/closewithoutsave.LSP"
+                    },
+                    {
+                        "file":  "Convert2Polyline.LSP",
+                        "version":  "1.0",
+                        "description":  "Converts lines, arcs, splines, ellipses, circles, polylines,",
+                        "commands":  [
+                                         "C:CONVERT2POLYLINE"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/Convert2Polyline.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Convert2Polyline.LSP"
+                    },
+                    {
+                        "file":  "convertlinetopolyline.lsp",
+                        "version":  "1.0",
+                        "description":  "Converts the current pickfirst selection of lines/arcs",
+                        "commands":  [
+                                         "C:CPL"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/convertlinetopolyline.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/convertlinetopolyline.lsp"
+                    },
+                    {
+                        "file":  "copy mtext style.lsp",
+                        "version":  "1.0",
+                        "description":  "Copies MText style, height, and width factor to a temp file (CMGET)",
+                        "commands":  [
+                                         "C:CMGET",
+                                         "C:CMSET"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/copy mtext style.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/copy mtext style.lsp"
+                    },
+                    {
+                        "file":  "CopyToAllLayouts.LSP",
+                        "version":  "1.0",
+                        "description":  "Copies selected objects from the current paper-space layout to all",
+                        "commands":  [
+                                         "C:CTAL"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/CopyToAllLayouts.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/CopyToAllLayouts.LSP"
+                    },
+                    {
+                        "file":  "CopytoIntersection.lsp",
+                        "version":  "1.0",
+                        "description":  "Copies a selected object to every intersection point found among",
+                        "commands":  [
+                                         "C:FOO"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/CopytoIntersection.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/CopytoIntersection.lsp"
+                    },
+                    {
+                        "file":  "Create New Layer.lsp",
+                        "version":  "1.0",
+                        "description":  "Prompts for a layer name and color (1-255), creates the layer if it",
+                        "commands":  [
+                                         "C:CREATENEWLAYER"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/Create New Layer.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Create New Layer.lsp"
+                    },
+                    {
+                        "file":  "CreateLayer.lsp",
+                        "version":  "1.0",
+                        "description":  "Creates service layers from a predefined data list via a DCL dialog,",
+                        "commands":  [
+                                         "C:CLAY"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/CreateLayer.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/CreateLayer.lsp"
+                    },
+                    {
+                        "file":  "CreateTableStyle.lsp",
+                        "version":  "1.0",
+                        "description":  "Creates or replaces a custom AutoCAD table style with user-defined",
+                        "commands":  [
+                                         "C:CREATETABLESTYLE"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/CreateTableStyle.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/CreateTableStyle.lsp"
+                    },
+                    {
+                        "file":  "DBCountZ.lsp",
+                        "version":  "1.1",
+                        "description":  "Counts standard blocks, dynamic blocks, and xrefs in the current layout,",
+                        "commands":  [
+                                         "C:DBZ"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/DBCountZ.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/DBCountZ.lsp"
+                    },
+                    {
+                        "file":  "Delete Bad Page Setup.lsp",
+                        "version":  "1.0",
+                        "description":  "Deletes a named plot configuration (page setup) from the current",
+                        "commands":  [
+                                         "C:DELETEBADPS"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/Delete Bad Page Setup.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Delete Bad Page Setup.lsp"
+                    },
+                    {
+                        "file":  "DeleteAllHatches.lsp",
+                        "version":  "1.0",
+                        "description":  "Deletes all hatch objects in the drawing, including hatches inside",
+                        "commands":  [
+                                         "C:DELALLHATCHES"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/DeleteAllHatches.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/DeleteAllHatches.lsp"
+                    },
+                    {
+                        "file":  "DeleteFreezeOfflayer.lsp",
+                        "version":  "1.0",
+                        "description":  "Deletes objects on frozen or off layers (excluding 0, Defpoints, and",
+                        "commands":  [
+                                         "C:FRZLAYDEL"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/DeleteFreezeOfflayer.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/DeleteFreezeOfflayer.lsp"
+                    },
+                    {
+                        "file":  "DeleteNullBlock.lsp",
+                        "version":  "1.0",
+                        "description":  "Finds empty block definitions, removes their inserts (including nested),",
+                        "commands":  [
+                                         "C:DELNULLBLOCKS"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/DeleteNullBlock.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/DeleteNullBlock.lsp"
+                    },
+                    {
+                        "file":  "deletesolid.lsp",
+                        "version":  "1.0",
+                        "description":  "Deletes all SOLID and 3DSOLID entities in the drawing within a single",
+                        "commands":  [
+                                         "C:DELSOLIDS"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/deletesolid.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/deletesolid.lsp"
+                    },
+                    {
+                        "file":  "DimRect.lsp",
+                        "version":  "1.0",
+                        "description":  "Labels selected closed polyline rectangles with width x height text at",
+                        "commands":  [
+                                         "C:DR"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/DimRect.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/DimRect.lsp"
+                    },
+                    {
+                        "file":  "DimTextWhite.lsp",
+                        "version":  "1.0",
+                        "description":  "Sets dimension text color to 7 (white/black) on all dimstyles and all",
+                        "commands":  [
+                                         "C:DIMTXT7"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/DimTextWhite.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/DimTextWhite.lsp"
+                    },
+                    {
+                        "file":  "DumpObjectMethod.lsp",
+                        "version":  "1.0",
+                        "description":  "Dumps VLA methods/properties (VDumpIt) or DXF group codes (DumpIt) for",
+                        "commands":  [
+                                         "C:VDUMPIT",
+                                         "C:DUMPIT"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/DumpObjectMethod.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/DumpObjectMethod.lsp"
+                    },
+                    {
+                        "file":  "DuplicateLayout.lsp",
+                        "version":  "1.0",
+                        "description":  "Creates multiple copies of a specified layout tab (defaults to the",
+                        "commands":  [
+                                         "C:DUPLAYOUT"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/DuplicateLayout.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/DuplicateLayout.lsp"
+                    },
+                    {
+                        "file":  "dynblock - select smart block similar state.LSP",
+                        "version":  "1.0",
+                        "description":  "Dynamic block tools: dump properties (tdb), select similar effective-name",
+                        "commands":  [
+                                         "C:TDB",
+                                         "C:FDB",
+                                         "C:REPDB"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/dynblock - select smart block similar state.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/dynblock - select smart block similar state.LSP"
+                    },
+                    {
+                        "file":  "ezXclip.lsp",
+                        "version":  "1.0",
+                        "description":  "Quick XCLIP helper: select a block or xref and a polyline boundary to",
+                        "commands":  [
+                                         "C:XC"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/ezXclip.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ezXclip.lsp"
+                    },
+                    {
+                        "file":  "FILLETALL.lsp",
+                        "version":  "1.0",
+                        "description":  "Fillets multiple polylines with a user-defined radius that can be saved",
+                        "commands":  [
+                                         "C:FILLETALL"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/FILLETALL.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/FILLETALL.lsp"
+                    },
+                    {
+                        "file":  "Find And Select.lsp",
+                        "version":  "1.0",
+                        "description":  "Finds and grips TEXT/MTEXT on the current layout whose content contains",
+                        "commands":  [
+                                         "C:FSC"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/Find And Select.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Find And Select.lsp"
+                    },
+                    {
+                        "file":  "Flat.LSP",
+                        "version":  "1.0",
+                        "description":  "Flattens all non-xref block entities to elevation 0 by moving them",
+                        "commands":  [
+                                         "C:FLAT"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/Flat.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Flat.LSP"
+                    },
+                    {
+                        "file":  "FlatZ.lsp",
+                        "version":  "1.0",
+                        "description":  "Sets the Z coordinate of insertion/point group-code 10 on all entities",
+                        "commands":  [
+                                         "C:FLATZ"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/FlatZ.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/FlatZ.lsp"
+                    },
+                    {
+                        "file":  "ForceDetachXref.lsp",
+                        "version":  "1.0",
+                        "description":  "Lists DWG xrefs, images, PDFs, DWFs, and DGNs in a multi-select dialog,",
+                        "commands":  [
+                                         "C:FDX"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/ForceDetachXref.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ForceDetachXref.lsp"
+                    },
+                    {
+                        "file":  "GenLayout.lsp",
+                        "version":  "1.0",
+                        "description":  "Creates numbered DwgArr_ layouts from selected rectangles using a",
+                        "commands":  [
+                                         "C:GENLAYOUTS"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/GenLayout.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/GenLayout.lsp"
+                    },
+                    {
+                        "file":  "Goto.lsp",
+                        "version":  "1.0",
+                        "description":  "Switches to a layout tab by entering its tab-order number.",
+                        "commands":  [
+                                         "C:GOTO"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/Goto.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Goto.lsp"
+                    },
+                    {
+                        "file":  "HatchTransparency.lsp",
+                        "version":  "1.0",
+                        "description":  "Sets transparency (0-90) on all hatch objects in the drawing, including",
+                        "commands":  [
+                                         "C:HATCHTRANS"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/HatchTransparency.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/HatchTransparency.lsp"
+                    },
+                    {
+                        "file":  "JoinSmarter.lsp",
+                        "version":  "1.0",
+                        "description":  "Flattens selected lines, arcs, and polylines to Z=0, then joins them",
+                        "commands":  [
+                                         "C:JOINFUZZ"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/JoinSmarter.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/JoinSmarter.lsp"
+                    },
+                    {
+                        "file":  "LayerControl.lsp",
+                        "version":  "1.0",
+                        "description":  "Quick layer utilities: set/rename/change/freeze/off/lock, bulk thaw/on/",
+                        "commands":  [
+                                         "C:SL",
+                                         "C:RL",
+                                         "C:CL",
+                                         "C:FL",
+                                         "C:OL",
+                                         "C:LO",
+                                         "C:ULO",
+                                         "C:FA",
+                                         "C:TA",
+                                         "C:OA",
+                                         "C:UA",
+                                         "C:OPENALL",
+                                         "C:SAVELAYERSTATE",
+                                         "C:RESTORELAYERSTATE",
+                                         "C:DELLAYERSTATE"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/LayerControl.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/LayerControl.lsp"
+                    },
+                    {
+                        "file":  "LayerSetColor.lsp",
+                        "version":  "1.0",
+                        "description":  "Changes the layer color when all selected objects share the same layer;",
+                        "commands":  [
+                                         "C:SETC"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/LayerSetColor.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/LayerSetColor.lsp"
+                    },
+                    {
+                        "file":  "LayerState.lsp",
+                        "version":  "1.0",
+                        "description":  "Saves or restores a drawing-named temporary layer state (exported to",
+                        "commands":  [
+                                         "C:SAVE-TEMP-LAYERSTATE",
+                                         "C:RESTORE-TEMP-LAYERSTATE",
+                                         "C:LSS",
+                                         "C:LSR"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/LayerState.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/LayerState.lsp"
+                    },
+                    {
+                        "file":  "LayoutsToDwgs.lsp",
+                        "version":  "1.0",
+                        "description":  "Exports each non-empty layout to a separate drawing file in the current",
+                        "commands":  [
+                                         "C:LAYOUTSTODWGS"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/LayoutsToDwgs.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/LayoutsToDwgs.lsp"
+                    },
+                    {
+                        "file":  "LightLayout.lsp",
+                        "version":  "9.0",
+                        "description":  "Generates multi-room LED lighting layouts with block picker, spacing",
+                        "commands":  [
+                                         "C:LIGHTLAYOUT"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/LightLayout.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/LightLayout.lsp"
+                    },
+                    {
+                        "file":  "LV.LSP",
+                        "version":  "1.0",
+                        "description":  "Locks or unlocks the Display Locked property on all paper-space",
+                        "commands":  [
+                                         "C:LV"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/LV.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/LV.LSP"
+                    },
+                    {
+                        "file":  "MakeLayout.lsp",
+                        "version":  "0.2",
+                        "description":  "Creates a base layout block from entities on unlocked/thawed layers,",
+                        "commands":  [
+                                         "C:MAKELAYOUT"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/MakeLayout.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/MakeLayout.lsp"
+                    },
+                    {
+                        "file":  "matchatts - Match Attribute.LSP",
+                        "version":  "1.21",
+                        "description":  "Matches selected attribute values from a source block to other",
+                        "commands":  [
+                                         "C:MATCHATTS"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/matchatts - Match Attribute.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/matchatts - Match Attribute.LSP"
+                    },
+                    {
+                        "file":  "MidAreaMAA.lsp",
+                        "version":  "1.0",
+                        "description":  "Labels closed polylines with live area-field MText at the centroid",
+                        "commands":  [
+                                         "C:MIDAREA"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/MidAreaMAA.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/MidAreaMAA.lsp"
+                    },
+                    {
+                        "file":  "MidlenMAA.lsp",
+                        "version":  "1.0",
+                        "description":  "Labels selected linear/curved objects with live length-field MText",
+                        "commands":  [
+                                         "C:MIDLEN"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/MidlenMAA.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/MidlenMAA.lsp"
+                    },
+                    {
+                        "file":  "MoveToLayer M2L.lsp",
+                        "version":  "1.0",
+                        "description":  "Moves selected entities to a chosen layer using a character-by-",
+                        "commands":  [
+                                         "C:M2L"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/MoveToLayer M2L.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/MoveToLayer M2L.lsp"
+                    },
+                    {
+                        "file":  "MovetoOrigin.LSP",
+                        "version":  "1.0",
+                        "description":  "Moves selected objects from a picked base point to the origin (0,0,0).",
+                        "commands":  [
+                                         "C:ORI"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/MovetoOrigin.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/MovetoOrigin.LSP"
+                    },
+                    {
+                        "file":  "Nuclear Explode.lsp",
+                        "version":  "1.0",
+                        "description":  "Fully explodes/binds content, forces Layer 0 and ByLayer properties,",
+                        "commands":  [
+                                         "C:NUCLEARTOTAL"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/Nuclear Explode.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Nuclear Explode.lsp"
+                    },
+                    {
+                        "file":  "PageSetupMAA1.0.lsp",
+                        "version":  "1.8.2",
+                        "description":  "Dialog to apply, import, and manage page setups across layouts",
+                        "commands":  [
+                                         "C:PSU",
+                                         "C:MAA_PAGESETUPS"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/PageSetupMAA1.0.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/PageSetupMAA1.0.lsp"
+                    },
+                    {
+                        "file":  "pline-circle.LSP",
+                        "version":  "1.0",
+                        "description":  "Draws a polyline then places circles at start, end, or both;",
+                        "commands":  [
+                                         "C:PLCIRCLE"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/pline-circle.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/pline-circle.LSP"
+                    },
+                    {
+                        "file":  "PSLTSZero.lsp",
+                        "version":  "1.0",
+                        "description":  "Sets PSLTSCALE and MSLTSCALE to 0 on every paper space layout.",
+                        "commands":  [
+                                         "C:PS0"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/PSLTSZero.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/PSLTSZero.lsp"
+                    },
+                    {
+                        "file":  "PurgeSaveQuit-QS SQ.LSP",
+                        "version":  "1.0",
+                        "description":  "Purges excess blocks, zooms extents on all layouts, then saves",
+                        "commands":  [
+                                         "C:QS",
+                                         "C:SQ"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/PurgeSaveQuit-QS SQ.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/PurgeSaveQuit-QS SQ.LSP"
+                    },
+                    {
+                        "file":  "QuickArrayPath.lsp",
+                        "version":  "1.0",
+                        "description":  "Creates a path array from pre-selected objects along a picked",
+                        "commands":  [
+                                         "C:ARR"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/QuickArrayPath.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/QuickArrayPath.lsp"
+                    },
+                    {
+                        "file":  "QuickBlock.lsp",
+                        "version":  "1.0",
+                        "description":  "Creates a named block from a selection via DCL dialog, with",
+                        "commands":  [
+                                         "C:QUICKBLOCK"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/QuickBlock.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/QuickBlock.lsp"
+                    },
+                    {
+                        "file":  "QUICK-LMAN.LSP",
+                        "version":  "1.0",
+                        "description":  "Saves (LMS) or restores (LMR) a temporary layer state named $TEMP.",
+                        "commands":  [
+                                         "C:LMS",
+                                         "C:LMR"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/QUICK-LMAN.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/QUICK-LMAN.LSP"
+                    },
+                    {
+                        "file":  "QuickUCS.lsp",
+                        "version":  "1.5",
+                        "description":  "Sets a new UCS from a line or polyline segment with PLAN preview",
+                        "commands":  [
+                                         "C:QCS"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/QuickUCS.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/QuickUCS.lsp"
+                    },
+                    {
+                        "file":  "Rectangle with Revision Cloud.LSP",
+                        "version":  "1.0",
+                        "description":  "Draws a rectangle and converts it into a revision cloud.",
+                        "commands":  [
+                                         "C:REV"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/Rectangle with Revision Cloud.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Rectangle with Revision Cloud.LSP"
+                    },
+                    {
+                        "file":  "Rectangle with Solid Hatch.lsp",
+                        "version":  "1.0",
+                        "description":  "Draws a rectangle and fills it with a 50% transparent solid hatch.",
+                        "commands":  [
+                                         "C:RES"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/Rectangle with Solid Hatch.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Rectangle with Solid Hatch.lsp"
+                    },
+                    {
+                        "file":  "Rectangle with Wipeout.lsp",
+                        "version":  "1.0",
+                        "description":  "Draws a rectangle, creates a wipeout from it, and sends the",
+                        "commands":  [
+                                         "C:REW"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/Rectangle with Wipeout.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Rectangle with Wipeout.lsp"
+                    },
+                    {
+                        "file":  "RectangleInViewport.lsp",
+                        "version":  "1.0",
+                        "description":  "Draws a closed polyline rectangle around the active view or",
+                        "commands":  [
+                                         "C:VBR"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/RectangleInViewport.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/RectangleInViewport.lsp"
+                    },
+                    {
+                        "file":  "RenameBlock.lsp",
+                        "version":  "1.0",
+                        "description":  "Renames a selected block to a user-specified name without needing",
+                        "commands":  [
+                                         "C:RB"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/RenameBlock.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/RenameBlock.lsp"
+                    },
+                    {
+                        "file":  "RenameLayer.lsp",
+                        "version":  "1.0",
+                        "description":  "Renames the layer of a selected object to a user-specified new name.",
+                        "commands":  [
+                                         "C:RNL"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/RenameLayer.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/RenameLayer.lsp"
+                    },
+                    {
+                        "file":  "REPLACEBLOCK.LSP",
+                        "version":  "20131013",
+                        "description":  "Changes referenced block names of inserts to another definition,",
+                        "commands":  [
+                                         "C:BKG_REPLACEBLOCK",
+                                         "C:BRBL"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/REPLACEBLOCK.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/REPLACEBLOCK.LSP"
+                    },
+                    {
+                        "file":  "ReplaceBlock2.lsp",
+                        "version":  "1.0",
+                        "description":  "Replaces selected block inserts with another block chosen by",
+                        "commands":  [
+                                         "C:RBLK"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/ReplaceBlock2.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ReplaceBlock2.lsp"
+                    },
+                    {
+                        "file":  "Reverse Layer Lock.lsp",
+                        "version":  "1.0",
+                        "description":  "Toggles the lock state of every layer (locked becomes unlocked and vice versa).",
+                        "commands":  [
+                                         "C:REVLOCK"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/Reverse Layer Lock.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Reverse Layer Lock.lsp"
+                    },
+                    {
+                        "file":  "rototxt - rotate text to current ucs.lsp",
+                        "version":  "1.0",
+                        "description":  "Rotates selected TEXT and MTEXT to match the current view twist",
+                        "commands":  [
+                                         "C:ROV"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/rototxt - rotate text to current ucs.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/rototxt - rotate text to current ucs.lsp"
+                    },
+                    {
+                        "file":  "SaveSelection.lsp",
+                        "version":  "1.0",
+                        "description":  "Stores, recalls, or removes named selection sets for reuse during",
+                        "commands":  [
+                                         "C:SSS"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/SaveSelection.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SaveSelection.lsp"
+                    },
+                    {
+                        "file":  "ScaleAll.lsp",
+                        "version":  "1.0",
+                        "description":  "Globally scales all drawing geometry from a base point and updates",
+                        "commands":  [
+                                         "C:SCALEALLANDLTS"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/ScaleAll.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ScaleAll.lsp"
+                    },
+                    {
+                        "file":  "SelectBlockAlongLine.lsp",
+                        "version":  "1.0",
+                        "description":  "Fence-selects objects along a picked LINE or LWPOLYLINE path.",
+                        "commands":  [
+                                         "C:FENCE_SELECT"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/SelectBlockAlongLine.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SelectBlockAlongLine.lsp"
+                    },
+                    {
+                        "file":  "SelectHatches.lsp",
+                        "version":  "1.0",
+                        "description":  "Selects all hatches (selhat) or all dimensions (seldim) in the drawing.",
+                        "commands":  [
+                                         "C:SELHAT",
+                                         "C:SELDIM"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/SelectHatches.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SelectHatches.lsp"
+                    },
+                    {
+                        "file":  "SelectNonContinous.LSP",
+                        "version":  "1.0",
+                        "description":  "Selects lines and curves whose object or ByLayer linetype is not",
+                        "commands":  [
+                                         "C:SELECTNONCONT"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/SelectNonContinous.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SelectNonContinous.LSP"
+                    },
+                    {
+                        "file":  "SelectNumbers.lsp",
+                        "version":  "1.0",
+                        "description":  "Selects TEXT/MTEXT objects whose content is purely numeric",
+                        "commands":  [
+                                         "C:SELECTNUMBERS"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/SelectNumbers.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SelectNumbers.lsp"
+                    },
+                    {
+                        "file":  "SelectPrevious.lsp",
+                        "version":  "1.0",
+                        "description":  "Re-selects the previous selection set (P) and grips the objects.",
+                        "commands":  [
+                                         "C:SR"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/SelectPrevious.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SelectPrevious.lsp"
+                    },
+                    {
+                        "file":  "SelectSameLengthPoly.lsp",
+                        "version":  "1.0",
+                        "description":  "Selects all polylines in the drawing that match the length of a",
+                        "commands":  [
+                                         "C:SAMELENGTHPOLY"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/SelectSameLengthPoly.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SelectSameLengthPoly.lsp"
+                    },
+                    {
+                        "file":  "SelectSimilarColor.LSP",
+                        "version":  "1.0",
+                        "description":  "Selects all LINE/LWPOLYLINE/POLYLINE entities that match the color",
+                        "commands":  [
+                                         "C:SSC"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/SelectSimilarColor.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SelectSimilarColor.LSP"
+                    },
+                    {
+                        "file":  "SelectSimilarLine.lsp",
+                        "version":  "1.0",
+                        "description":  "Selects LINE, ARC, POLYLINE, and LWPOLYLINE entities that match the",
+                        "commands":  [
+                                         "C:SDF"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/SelectSimilarLine.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SelectSimilarLine.lsp"
+                    },
+                    {
+                        "file":  "SelectSimilarView.lsp",
+                        "version":  "1.0",
+                        "description":  "Runs SELECTSIMILAR on a selection, then keeps only matches whose",
+                        "commands":  [
+                                         "C:SSW"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/SelectSimilarView.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SelectSimilarView.lsp"
+                    },
+                    {
+                        "file":  "SelectSimilarVisibilityState.LSP",
+                        "version":  "1.0",
+                        "description":  "Selects all dynamic block references that share the same visibility",
+                        "commands":  [
+                                         "C:YY"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/SelectSimilarVisibilityState.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SelectSimilarVisibilityState.LSP"
+                    },
+                    {
+                        "file":  "SelectText.lsp",
+                        "version":  "1.0",
+                        "description":  "Selects TEXT/MTEXT on the current layout whose content matches a",
+                        "commands":  [
+                                         "C:STT"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/SelectText.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SelectText.lsp"
+                    },
+                    {
+                        "file":  "set attrib style.lsp",
+                        "version":  "1.0",
+                        "description":  "Changes text style and width factor of a picked attribute tag across",
+                        "commands":  [
+                                         "C:CHATTSTYLE",
+                                         "C:CHATT",
+                                         "C:STYLELIST"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/set attrib style.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/set attrib style.lsp"
+                    },
+                    {
+                        "file":  "Set Current Layer.lsp",
+                        "version":  "1.0",
+                        "description":  "Sets the current layer from a selection when all selected objects",
+                        "commands":  [
+                                         "C:CD"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/Set Current Layer.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Set Current Layer.lsp"
+                    },
+                    {
+                        "file":  "SetCurrentLayer.lsp",
+                        "version":  "1.0",
+                        "description":  "Opens a live-search WPF dialog of drawing layers and sets the",
+                        "commands":  [
+                                         "C:SCL"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/SetCurrentLayer.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SetCurrentLayer.lsp"
+                    },
+                    {
+                        "file":  "Set-TableStyle-FontSize.lsp",
+                        "version":  "1.0",
+                        "description":  "Updates the current table style font size and cell margins for",
+                        "commands":  [
+                                         "C:TABSIZE",
+                                         "C:TEST-ERROR"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/Set-TableStyle-FontSize.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Set-TableStyle-FontSize.lsp"
+                    },
+                    {
+                        "file":  "SLD.lsp",
+                        "version":  "1.0",
+                        "description":  "Builds a distribution-board single-line diagram from configured",
+                        "commands":  [
+                                         "C:SLD"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/SLD.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SLD.lsp"
+                    },
+                    {
+                        "file":  "SocketLayout.LSP",
+                        "version":  "2.0",
+                        "description":  "Estimates socket outlet counts from room boundaries and places",
+                        "commands":  [
+                                         "C:SOCKETLAYOUT"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/SocketLayout.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SocketLayout.LSP"
+                    },
+                    {
+                        "file":  "StripMtext2 and Match MText.lsp",
+                        "version":  "1.0",
+                        "description":  "STRIPM cleans MText formatting via regex; MATCHM copies format",
+                        "commands":  [
+                                         "C:STRIPM",
+                                         "C:MATCHM"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/StripMtext2 and Match MText.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/StripMtext2 and Match MText.lsp"
+                    },
+                    {
+                        "file":  "SuperDetachR2.lsp",
+                        "version":  "2.1",
+                        "description":  "Removes missing/unreferenced xrefs, images, and datalinks with a",
+                        "commands":  [
+                                         "C:SUPERDETACH"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/SuperDetachR2.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SuperDetachR2.lsp"
+                    },
+                    {
+                        "file":  "SuperFlatten 1.1a.lsp",
+                        "version":  "1.1",
+                        "description":  "Flattens selected objects and block definitions to the WCS plane,",
+                        "commands":  [
+                                         "C:SUPERFLATTEN",
+                                         "C:SF"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/SuperFlatten 1.1a.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SuperFlatten 1.1a.lsp"
+                    },
+                    {
+                        "file":  "TADD_total area.LSP",
+                        "version":  "1.0",
+                        "description":  "Live totals of area, perimeter, and length for the pickfirst",
+                        "commands":  [
+                                         "C:TADD",
+                                         "C:TADD-R"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/TADD_total area.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/TADD_total area.LSP"
+                    },
+                    {
+                        "file":  "TAL - align text to object.LSP",
+                        "version":  "1.0",
+                        "description":  "Aligns selected TEXT vertically or horizontally to a reference",
+                        "commands":  [
+                                         "C:TALIGN"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/TAL - align text to object.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/TAL - align text to object.LSP"
+                    },
+                    {
+                        "file":  "Text2MtextMask.lsp",
+                        "version":  "1.0",
+                        "description":  "Converts TEXT to MText and/or applies background mask and optional",
+                        "commands":  [
+                                         "C:T2TM"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/Text2MtextMask.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Text2MtextMask.lsp"
+                    },
+                    {
+                        "file":  "TextReset to Current Style NUKEM.LSP",
+                        "version":  "6.0",
+                        "description":  "Deep-cleans Text/MText formatting, forces current text style,",
+                        "commands":  [
+                                         "C:NUKEM"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/TextReset to Current Style NUKEM.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/TextReset to Current Style NUKEM.LSP"
+                    },
+                    {
+                        "file":  "timer.lsp",
+                        "version":  "1.0",
+                        "description":  "Provides millisecond timer helpers and a CounterLoop demo that",
+                        "commands":  [
+                                         "C:COUNTERLOOP"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/timer.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/timer.lsp"
+                    },
+                    {
+                        "file":  "tlen.lsp",
+                        "version":  "1.0",
+                        "description":  "Reports the total length of selected lines, arcs, circles,",
+                        "commands":  [
+                                         "C:TLEN"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/tlen.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/tlen.lsp"
+                    },
+                    {
+                        "file":  "Trim Text Char.lsp",
+                        "version":  "1.0",
+                        "description":  "Trims a specified number of characters from the start or end of",
+                        "commands":  [
+                                         "C:TRIMT"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/Trim Text Char.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Trim Text Char.lsp"
+                    },
+                    {
+                        "file":  "UCSWorldPlan.lsp",
+                        "version":  "1.0",
+                        "description":  "Sets UCS to World with plan view, saves UCS named after the",
+                        "commands":  [
+                                         "C:UCSS",
+                                         "C:USAVE",
+                                         "C:URES"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/UCSWorldPlan.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/UCSWorldPlan.lsp"
+                    },
+                    {
+                        "file":  "ucsx90.lsp",
+                        "version":  "1.0",
+                        "description":  "Toggles UCS between World and a 90-degree rotation about the",
+                        "commands":  [
+                                         "C:UCSX90",
+                                         "C:UX"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/ucsx90.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ucsx90.lsp"
+                    },
+                    {
+                        "file":  "unformat.lsp",
+                        "version":  "1.0",
+                        "description":  "Lee Mac helper that returns a string with all MText formatting",
+                        "commands":  [
+
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/unformat.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/unformat.lsp"
+                    },
+                    {
+                        "file":  "ViewportRotatetoRectangle.lsp",
+                        "version":  "1.0",
+                        "description":  "Rotates and frames an active layout viewport to align with a",
+                        "commands":  [
+                                         "C:VPROT"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/ViewportRotatetoRectangle.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ViewportRotatetoRectangle.lsp"
+                    },
+                    {
+                        "file":  "VPtoRect.lsp",
+                        "version":  "1.0",
+                        "description":  "Draws a closed model-space rectangle matching the view extents",
+                        "commands":  [
+                                         "C:VPTORECT"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/VPtoRect.lsp",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/VPtoRect.lsp"
+                    },
+                    {
+                        "file":  "ZoomExtentsInAllLayouts-ZAL.LSP",
+                        "version":  "1.0",
+                        "description":  "Zooms extents in every paper-space layout, then restores the",
+                        "commands":  [
+                                         "C:ZAL"
+                                     ],
+                        "type":  "lsp",
+                        "path":  "AutoLispLoader/ZoomExtentsInAllLayouts-ZAL.LSP",
+                        "downloadUrl":  "https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ZoomExtentsInAllLayouts-ZAL.LSP"
+                    }
+                ]
+}
