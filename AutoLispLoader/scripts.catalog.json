@@ -8,8 +8,8 @@
                },
     "plugin":  {
                    "name":  "MAA AutoLISP Loader",
-                   "version":  "1.1.4",
-                   "downloadUrl":  "downloads/MAA-AutoLispLoader-v1.1.4.zip",
+                   "version":  "1.1.5",
+                   "downloadUrl":  "downloads/MAA-AutoLispLoader-v1.1.5.zip",
                    "releaseNotes":  "Active scripts auto-load in every drawing; multi-line Description: headers supported."
                },
     "scripts":  [
