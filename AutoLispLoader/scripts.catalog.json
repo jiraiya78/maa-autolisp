@@ -7,9 +7,9 @@
                    "path":  "AutoLispLoader"
                },
     "plugin":  {
-                   "name":  "AutoLISP Loader",
+                   "name":  "MAA AutoLISP Loader",
                    "version":  "1.0.0",
-                   "downloadUrl":  "#download-plugin",
+                   "downloadUrl":  "downloads/MAA-AutoLispLoader-v1.0.0.zip",
                    "releaseNotes":  "Library manager for AutoCAD — load, activate, and sync LISP routines."
                },
     "scripts":  [
