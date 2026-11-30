@@ -1,12 +1,12 @@
 # AutoLispLoader script catalog
-# generated: 2026-11-28T01:51:15.2081985Z
+# generated: 2026-11-30T03:18:34.1154277Z
 # source: jiraiya78/maa-autolisp/main/AutoLispLoader
 # count: 115
 
 FILE|AreaM.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Calculates the total area of selected closed curves
+DESC|Calculates the total area of selected closed curves (polylines, circles, ellipses, splines, regions).
 CMDS|C:AREAM
 PATH|AutoLispLoader/AreaM.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/AreaM.lsp
@@ -14,7 +14,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|areatable.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Builds a table of room number, type, and area from
+DESC|Builds a table of room number, type, and area from closed room polylines and nearby text on named layers.
 CMDS|C:NUMBER_TYPE_AREA_2_TABLE
 PATH|AutoLispLoader/areatable.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/areatable.lsp
@@ -22,7 +22,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|AssignData GetData1.1.LSP
 TYPE|lsp
 VERSION|1.1
-DESC|Assigns LDATA to entities with optional text labels; GetData
+DESC|Assigns LDATA to entities with optional text labels; GetData exports data, type, length, and area for closed polylines to CSV.
 CMDS|C:ASSIGNDATA, C:GETDATA
 PATH|AutoLispLoader/AssignData GetData1.1.LSP
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/AssignData GetData1.1.LSP
@@ -30,7 +30,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|AttnSyncAll.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Synchronizes attributes for every attributed block in the
+DESC|Synchronizes attributes for every attributed block in the drawing by running ATTSYNC on each block definition.
 CMDS|C:SYNCALLATTS
 PATH|AutoLispLoader/AttnSyncAll.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/AttnSyncAll.lsp
@@ -38,7 +38,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|BasicDraftingLISP.LSP
 TYPE|lsp
 VERSION|1.0
-DESC|Collection of drafting utilities: draw order, tilemode toggle,
+DESC|Collection of drafting utilities: draw order, tilemode toggle, layout tools, flatten, purge/save, xref bind, and selection helpers.
 CMDS|C:EE, C:BF, C:BB, C:CS, C:QQ, C:CTAL, C:FLAT, C:GOTO, C:LV, C:QS, C:SQ, C:ZAL, C:SELHAT, C:SELDIM, C:BINDA, C:H, C:CPS, C:SS, C:RED, C:REC, C:ZW, C:BC, C:BX, C:BE, C:PURGEALL
 PATH|AutoLispLoader/BasicDraftingLISP.LSP
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/BasicDraftingLISP.LSP
@@ -46,7 +46,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|BatchPageSetup.lsp
 TYPE|lsp
 VERSION|2.2
-DESC|Batch-assigns a page setup from a template/source drawing
+DESC|Batch-assigns a page setup from a template/source drawing to layouts across multiple drawings via ObjectDBX.
 CMDS|C:BPSA
 PATH|AutoLispLoader/BatchPageSetup.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/BatchPageSetup.lsp
@@ -54,7 +54,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|BatchRedefineBlock.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Batch-redefines block definitions from source drawings with
+DESC|Batch-redefines block definitions from source drawings with a dialog UI, status log, and folder-based processing.
 CMDS|C:UPDATEBLOCK, C:REDEFINEBLOCKS
 PATH|AutoLispLoader/BatchRedefineBlock.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/BatchRedefineBlock.lsp
@@ -62,7 +62,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|BatchXrefReplacer.lsp
 TYPE|lsp
 VERSION|6.4
-DESC|Batch replaces and renames Xref definitions in closed
+DESC|Batch replaces and renames Xref definitions in closed drawings using ObjectDBX, with progress feedback (v6.4).
 CMDS|C:BATCHXREFREPLACER
 PATH|AutoLispLoader/BatchXrefReplacer.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/BatchXrefReplacer.lsp
@@ -70,7 +70,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|BlockAndEntitiesColor.lsp
 TYPE|lsp
 VERSION|1.7
-DESC|Changes colors of selected entities and block contents,
+DESC|Changes colors of selected entities and block contents, with nested-block scope and optional ByBlock content mode.
 CMDS|C:CBEC
 PATH|AutoLispLoader/BlockAndEntitiesColor.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/BlockAndEntitiesColor.lsp
@@ -78,7 +78,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|BlockCountTable.lsp
 TYPE|lsp
 VERSION|1.3
-DESC|Generates a table of selected blocks with preview, name,
+DESC|Generates a table of selected blocks with preview, name, and quantity; groups dynamic blocks; optional CSV export.
 CMDS|C:BLKTABLE
 PATH|AutoLispLoader/BlockCountTable.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/BlockCountTable.lsp
@@ -86,7 +86,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|BlocksDimSequence.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Draws aligned dimensions between insertion points of
+DESC|Draws aligned dimensions between insertion points of selected blocks ordered by positional sequence.
 CMDS|C:BDS
 PATH|AutoLispLoader/BlocksDimSequence.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/BlocksDimSequence.lsp
@@ -94,7 +94,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|bringto.LSP
 TYPE|lsp
 VERSION|1.0
-DESC|Bring selected objects to front (BF) or send them
+DESC|Bring selected objects to front (BF) or send them to back (BB) using DRAWORDER.
 CMDS|C:BF, C:BB
 PATH|AutoLispLoader/bringto.LSP
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/bringto.LSP
@@ -102,7 +102,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|ChangeCase.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Converts selected TEXT, MTEXT, or block attributes
+DESC|Converts selected TEXT, MTEXT, or block attributes to uppercase or lowercase.
 CMDS|C:TCASE
 PATH|AutoLispLoader/ChangeCase.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ChangeCase.lsp
@@ -110,7 +110,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|ChangeColor.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Changes an entity's color by ACI index, temporarily
+DESC|Changes an entity's color by ACI index, temporarily unlocking its layer if needed, then regenerating.
 CMDS|C:CHGENTCOLOR
 PATH|AutoLispLoader/ChangeColor.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ChangeColor.lsp
@@ -118,7 +118,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|ChangeDimColor.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Changes dimension text color inside blocks and nested
+DESC|Changes dimension text color inside blocks and nested blocks for all blocks or a selected block definition.
 CMDS|C:CHDIMCOL
 PATH|AutoLispLoader/ChangeDimColor.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ChangeDimColor.lsp
@@ -126,7 +126,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|ChangeHatchColor.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Changes all hatch colors in the drawing and nested
+DESC|Changes all hatch colors in the drawing and nested block definitions (not Xrefs) to a user-specified ACI color.
 CMDS|C:CHC
 PATH|AutoLispLoader/ChangeHatchColor.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ChangeHatchColor.lsp
@@ -134,7 +134,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|ChangeMtextWidth.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Forces a new width factor on selected MTEXT by stripping
+DESC|Forces a new width factor on selected MTEXT by stripping existing \W overrides and applying a fresh width code.
 CMDS|C:CHMTEXTWIDTH
 PATH|AutoLispLoader/ChangeMtextWidth.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ChangeMtextWidth.lsp
@@ -142,7 +142,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|ChangeTileMode.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Toggles between model space and the current layout
+DESC|Toggles between model space and the current layout paper space by switching TILEMODE.
 CMDS|C:CS
 PATH|AutoLispLoader/ChangeTileMode.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ChangeTileMode.lsp
@@ -150,7 +150,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|Circular Wipeout.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Converts a selected circle into a 64-sided wipeout
+DESC|Converts a selected circle into a 64-sided wipeout and sends it to the back of the draw order.
 CMDS|C:CW
 PATH|AutoLispLoader/Circular Wipeout.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Circular Wipeout.lsp
@@ -166,7 +166,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|Convert2Polyline.LSP
 TYPE|lsp
 VERSION|1.0
-DESC|Converts lines, arcs, splines, ellipses, circles, polylines,
+DESC|Converts lines, arcs, splines, ellipses, circles, polylines, and regions to LWPOLYLINE while preserving properties.
 CMDS|C:CONVERT2POLYLINE
 PATH|AutoLispLoader/Convert2Polyline.LSP
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Convert2Polyline.LSP
@@ -174,7 +174,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|convertlinetopolyline.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Converts the current pickfirst selection of lines/arcs
+DESC|Converts the current pickfirst selection of lines/arcs to a polyline via PEDIT Multiple.
 CMDS|C:CPL
 PATH|AutoLispLoader/convertlinetopolyline.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/convertlinetopolyline.lsp
@@ -182,7 +182,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|copy mtext style.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Copies MText style, height, and width factor to a temp file (CMGET)
+DESC|Copies MText style, height, and width factor to a temp file (CMGET) and applies that formatting to target MText in any drawing (CMSET).
 CMDS|C:CMGET, C:CMSET
 PATH|AutoLispLoader/copy mtext style.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/copy mtext style.lsp
@@ -190,7 +190,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|CopyToAllLayouts.LSP
 TYPE|lsp
 VERSION|1.0
-DESC|Copies selected objects from the current paper-space layout to all
+DESC|Copies selected objects from the current paper-space layout to all other layouts (excluding Model space).
 CMDS|C:CTAL
 PATH|AutoLispLoader/CopyToAllLayouts.LSP
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/CopyToAllLayouts.LSP
@@ -198,7 +198,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|CopytoIntersection.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Copies a selected object to every intersection point found among
+DESC|Copies a selected object to every intersection point found among selected gridlines (LINE, LWPOLYLINE, or XLINE).
 CMDS|C:FOO
 PATH|AutoLispLoader/CopytoIntersection.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/CopytoIntersection.lsp
@@ -206,7 +206,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|Create New Layer.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Prompts for a layer name and color (1-255), creates the layer if it
+DESC|Prompts for a layer name and color (1-255), creates the layer if it does not exist, and sets it as the current layer.
 CMDS|C:CREATENEWLAYER
 PATH|AutoLispLoader/Create New Layer.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Create New Layer.lsp
@@ -214,7 +214,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|CreateLayer.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Creates service layers from a predefined data list via a DCL dialog,
+DESC|Creates service layers from a predefined data list via a DCL dialog, with linetype loading and auto-recovery (VLA/entmake).
 CMDS|C:CLAY
 PATH|AutoLispLoader/CreateLayer.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/CreateLayer.lsp
@@ -222,7 +222,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|CreateTableStyle.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Creates or replaces a custom AutoCAD table style with user-defined
+DESC|Creates or replaces a custom AutoCAD table style with user-defined name, title/data text heights, and cell margins.
 CMDS|C:CREATETABLESTYLE
 PATH|AutoLispLoader/CreateTableStyle.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/CreateTableStyle.lsp
@@ -230,7 +230,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|DBCountZ.lsp
 TYPE|lsp
 VERSION|1.1
-DESC|Counts standard blocks, dynamic blocks, and xrefs in the current layout,
+DESC|Counts standard blocks, dynamic blocks, and xrefs in the current layout, including visibility-state totals; can write CSV/TXT and create a table.
 CMDS|C:DBZ
 PATH|AutoLispLoader/DBCountZ.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/DBCountZ.lsp
@@ -238,7 +238,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|Delete Bad Page Setup.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Deletes a named plot configuration (page setup) from the current
+DESC|Deletes a named plot configuration (page setup) from the current drawing after prompting for its name.
 CMDS|C:DELETEBADPS
 PATH|AutoLispLoader/Delete Bad Page Setup.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Delete Bad Page Setup.lsp
@@ -246,7 +246,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|DeleteAllHatches.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Deletes all hatch objects in the drawing, including hatches inside
+DESC|Deletes all hatch objects in the drawing, including hatches inside blocks and nested blocks (skips Xrefs).
 CMDS|C:DELALLHATCHES
 PATH|AutoLispLoader/DeleteAllHatches.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/DeleteAllHatches.lsp
@@ -254,7 +254,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|DeleteFreezeOfflayer.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Deletes objects on frozen or off layers (excluding 0, Defpoints, and
+DESC|Deletes objects on frozen or off layers (excluding 0, Defpoints, and xref layers), then purges the drawing.
 CMDS|C:FRZLAYDEL
 PATH|AutoLispLoader/DeleteFreezeOfflayer.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/DeleteFreezeOfflayer.lsp
@@ -262,7 +262,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|DeleteNullBlock.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Finds empty block definitions, removes their inserts (including nested),
+DESC|Finds empty block definitions, removes their inserts (including nested), and purges null blocks from the drawing.
 CMDS|C:DELNULLBLOCKS
 PATH|AutoLispLoader/DeleteNullBlock.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/DeleteNullBlock.lsp
@@ -270,7 +270,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|deletesolid.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Deletes all SOLID and 3DSOLID entities in the drawing within a single
+DESC|Deletes all SOLID and 3DSOLID entities in the drawing within a single undo group.
 CMDS|C:DELSOLIDS
 PATH|AutoLispLoader/deletesolid.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/deletesolid.lsp
@@ -278,7 +278,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|DimRect.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Labels selected closed polyline rectangles with width x height text at
+DESC|Labels selected closed polyline rectangles with width x height text at a configurable height, precision, and placement.
 CMDS|C:DR
 PATH|AutoLispLoader/DimRect.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/DimRect.lsp
@@ -286,7 +286,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|DimTextWhite.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Sets dimension text color to 7 (white/black) on all dimstyles and all
+DESC|Sets dimension text color to 7 (white/black) on all dimstyles and all dimension entities in the drawing.
 CMDS|C:DIMTXT7
 PATH|AutoLispLoader/DimTextWhite.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/DimTextWhite.lsp
@@ -294,7 +294,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|DumpObjectMethod.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Dumps VLA methods/properties (VDumpIt) or DXF group codes (DumpIt) for
+DESC|Dumps VLA methods/properties (VDumpIt) or DXF group codes (DumpIt) for selected entities to the text screen.
 CMDS|C:VDUMPIT, C:DUMPIT
 PATH|AutoLispLoader/DumpObjectMethod.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/DumpObjectMethod.lsp
@@ -302,7 +302,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|DuplicateLayout.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Creates multiple copies of a specified layout tab (defaults to the
+DESC|Creates multiple copies of a specified layout tab (defaults to the current layout and 2 copies).
 CMDS|C:DUPLAYOUT
 PATH|AutoLispLoader/DuplicateLayout.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/DuplicateLayout.lsp
@@ -310,7 +310,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|dynblock - select smart block similar state.LSP
 TYPE|lsp
 VERSION|1.0
-DESC|Dynamic block tools: dump properties (tdb), select similar effective-name
+DESC|Dynamic block tools: dump properties (tdb), select similar effective-name blocks (fdb), and replace selected dynamic blocks (repdb).
 CMDS|C:TDB, C:FDB, C:REPDB
 PATH|AutoLispLoader/dynblock - select smart block similar state.LSP
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/dynblock - select smart block similar state.LSP
@@ -318,7 +318,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|ezXclip.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Quick XCLIP helper: select a block or xref and a polyline boundary to
+DESC|Quick XCLIP helper: select a block or xref and a polyline boundary to clip the reference.
 CMDS|C:XC
 PATH|AutoLispLoader/ezXclip.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ezXclip.lsp
@@ -326,7 +326,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|FILLETALL.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Fillets multiple polylines with a user-defined radius that can be saved
+DESC|Fillets multiple polylines with a user-defined radius that can be saved and reused from a temp file.
 CMDS|C:FILLETALL
 PATH|AutoLispLoader/FILLETALL.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/FILLETALL.lsp
@@ -334,7 +334,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|Find And Select.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Finds and grips TEXT/MTEXT on the current layout whose content contains
+DESC|Finds and grips TEXT/MTEXT on the current layout whose content contains a user-entered full or partial string.
 CMDS|C:FSC
 PATH|AutoLispLoader/Find And Select.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Find And Select.lsp
@@ -342,7 +342,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|Flat.LSP
 TYPE|lsp
 VERSION|1.0
-DESC|Flattens all non-xref block entities to elevation 0 by moving them
+DESC|Flattens all non-xref block entities to elevation 0 by moving them through extreme Z offsets.
 CMDS|C:FLAT
 PATH|AutoLispLoader/Flat.LSP
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Flat.LSP
@@ -350,7 +350,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|FlatZ.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Sets the Z coordinate of insertion/point group-code 10 on all entities
+DESC|Sets the Z coordinate of insertion/point group-code 10 on all entities in the drawing to 0.0.
 CMDS|C:FLATZ
 PATH|AutoLispLoader/FlatZ.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/FlatZ.lsp
@@ -358,7 +358,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|ForceDetachXref.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Lists DWG xrefs, images, PDFs, DWFs, and DGNs in a multi-select dialog,
+DESC|Lists DWG xrefs, images, PDFs, DWFs, and DGNs in a multi-select dialog, then force-erases instances and detaches them.
 CMDS|C:FDX
 PATH|AutoLispLoader/ForceDetachXref.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ForceDetachXref.lsp
@@ -366,7 +366,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|GenLayout.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Creates numbered DwgArr_ layouts from selected rectangles using a
+DESC|Creates numbered DwgArr_ layouts from selected rectangles using a (plotArrTemplate) layout, fitting a viewport to each rectangle.
 CMDS|C:GENLAYOUTS
 PATH|AutoLispLoader/GenLayout.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/GenLayout.lsp
@@ -382,7 +382,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|HatchTransparency.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Sets transparency (0-90) on all hatch objects in the drawing, including
+DESC|Sets transparency (0-90) on all hatch objects in the drawing, including hatches inside blocks and nested blocks.
 CMDS|C:HATCHTRANS
 PATH|AutoLispLoader/HatchTransparency.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/HatchTransparency.lsp
@@ -390,7 +390,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|JoinSmarter.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Flattens selected lines, arcs, and polylines to Z=0, then joins them
+DESC|Flattens selected lines, arcs, and polylines to Z=0, then joins them while bridging gaps up to a user-defined fuzz distance.
 CMDS|C:JOINFUZZ
 PATH|AutoLispLoader/JoinSmarter.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/JoinSmarter.lsp
@@ -398,7 +398,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|LayerControl.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Quick layer utilities: set/rename/change/freeze/off/lock, bulk thaw/on/
+DESC|Quick layer utilities: set/rename/change/freeze/off/lock, bulk thaw/on/ unlock, and temporary layer-state save/restore.
 CMDS|C:SL, C:RL, C:CL, C:FL, C:OL, C:LO, C:ULO, C:FA, C:TA, C:OA, C:UA, C:OPENALL, C:SAVELAYERSTATE, C:RESTORELAYERSTATE, C:DELLAYERSTATE
 PATH|AutoLispLoader/LayerControl.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/LayerControl.lsp
@@ -406,7 +406,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|LayerSetColor.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Changes the layer color when all selected objects share the same layer;
+DESC|Changes the layer color when all selected objects share the same layer; prompts for an ACI color number (1-255).
 CMDS|C:SETC
 PATH|AutoLispLoader/LayerSetColor.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/LayerSetColor.lsp
@@ -414,7 +414,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|LayerState.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Saves or restores a drawing-named temporary layer state (exported to
+DESC|Saves or restores a drawing-named temporary layer state (exported to %TEMP%); aliases LSS and LSR.
 CMDS|C:SAVE-TEMP-LAYERSTATE, C:RESTORE-TEMP-LAYERSTATE, C:LSS, C:LSR
 PATH|AutoLispLoader/LayerState.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/LayerState.lsp
@@ -422,7 +422,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|LayoutsToDwgs.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Exports each non-empty layout to a separate drawing file in the current
+DESC|Exports each non-empty layout to a separate drawing file in the current drawing folder (overwrites existing files).
 CMDS|C:LAYOUTSTODWGS
 PATH|AutoLispLoader/LayoutsToDwgs.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/LayoutsToDwgs.lsp
@@ -430,7 +430,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|LightLayout.lsp
 TYPE|lsp
 VERSION|9.0
-DESC|Generates multi-room LED lighting layouts with block picker, spacing
+DESC|Generates multi-room LED lighting layouts with block picker, spacing options, and saved config (FAST v9).
 CMDS|C:LIGHTLAYOUT
 PATH|AutoLispLoader/LightLayout.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/LightLayout.lsp
@@ -438,7 +438,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|LV.LSP
 TYPE|lsp
 VERSION|1.0
-DESC|Locks or unlocks the Display Locked property on all paper-space
+DESC|Locks or unlocks the Display Locked property on all paper-space viewports to prevent accidental view shifts.
 CMDS|C:LV
 PATH|AutoLispLoader/LV.LSP
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/LV.LSP
@@ -446,7 +446,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|MakeLayout.lsp
 TYPE|lsp
 VERSION|0.2
-DESC|Creates a base layout block from entities on unlocked/thawed layers,
+DESC|Creates a base layout block from entities on unlocked/thawed layers, with confirmation dialog and user-specified block name.
 CMDS|C:MAKELAYOUT
 PATH|AutoLispLoader/MakeLayout.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/MakeLayout.lsp
@@ -454,7 +454,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|matchatts - Match Attribute.LSP
 TYPE|lsp
 VERSION|1.21
-DESC|Matches selected attribute values from a source block to other
+DESC|Matches selected attribute values from a source block to other blocks of the same name via a tag-selection dialog.
 CMDS|C:MATCHATTS
 PATH|AutoLispLoader/matchatts - Match Attribute.LSP
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/matchatts - Match Attribute.LSP
@@ -462,7 +462,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|MidAreaMAA.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Labels closed polylines with live area-field MText at the centroid
+DESC|Labels closed polylines with live area-field MText at the centroid showing drawing units, mÂ², and ftÂ².
 CMDS|C:MIDAREA
 PATH|AutoLispLoader/MidAreaMAA.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/MidAreaMAA.lsp
@@ -470,7 +470,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|MidlenMAA.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Labels selected linear/curved objects with live length-field MText
+DESC|Labels selected linear/curved objects with live length-field MText at midpoint; supports decimals, suffix, and thousand separators.
 CMDS|C:MIDLEN
 PATH|AutoLispLoader/MidlenMAA.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/MidlenMAA.lsp
@@ -478,7 +478,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|MoveToLayer M2L.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Moves selected entities to a chosen layer using a character-by-
+DESC|Moves selected entities to a chosen layer using a character-by- character instant search window.
 CMDS|C:M2L
 PATH|AutoLispLoader/MoveToLayer M2L.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/MoveToLayer M2L.lsp
@@ -494,7 +494,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|Nuclear Explode.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Fully explodes/binds content, forces Layer 0 and ByLayer properties,
+DESC|Fully explodes/binds content, forces Layer 0 and ByLayer properties, flattens Z, then purges and audits the drawing.
 CMDS|C:NUCLEARTOTAL
 PATH|AutoLispLoader/Nuclear Explode.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Nuclear Explode.lsp
@@ -502,7 +502,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|PageSetupMAA1.0.lsp
 TYPE|lsp
 VERSION|1.8.2
-DESC|Dialog to apply, import, and manage page setups across layouts
+DESC|Dialog to apply, import, and manage page setups across layouts with template support and last-path memory (MAA enhanced).
 CMDS|C:PSU, C:MAA_PAGESETUPS
 PATH|AutoLispLoader/PageSetupMAA1.0.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/PageSetupMAA1.0.lsp
@@ -510,7 +510,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|pline-circle.LSP
 TYPE|lsp
 VERSION|1.0
-DESC|Draws a polyline then places circles at start, end, or both;
+DESC|Draws a polyline then places circles at start, end, or both; diameter and location options persist in a temp config file.
 CMDS|C:PLCIRCLE
 PATH|AutoLispLoader/pline-circle.LSP
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/pline-circle.LSP
@@ -526,7 +526,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|PurgeSaveQuit-QS SQ.LSP
 TYPE|lsp
 VERSION|1.0
-DESC|Purges excess blocks, zooms extents on all layouts, then saves
+DESC|Purges excess blocks, zooms extents on all layouts, then saves (QS) or saves and closes the drawing (SQ).
 CMDS|C:QS, C:SQ
 PATH|AutoLispLoader/PurgeSaveQuit-QS SQ.LSP
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/PurgeSaveQuit-QS SQ.LSP
@@ -534,7 +534,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|QuickArrayPath.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Creates a path array from pre-selected objects along a picked
+DESC|Creates a path array from pre-selected objects along a picked path using a user-specified distance between items.
 CMDS|C:ARR
 PATH|AutoLispLoader/QuickArrayPath.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/QuickArrayPath.lsp
@@ -542,7 +542,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|QuickBlock.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Creates a named block from a selection via DCL dialog, with
+DESC|Creates a named block from a selection via DCL dialog, with optional redefine of an existing block definition.
 CMDS|C:QUICKBLOCK
 PATH|AutoLispLoader/QuickBlock.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/QuickBlock.lsp
@@ -558,7 +558,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|QuickUCS.lsp
 TYPE|lsp
 VERSION|1.5
-DESC|Sets a new UCS from a line or polyline segment with PLAN preview
+DESC|Sets a new UCS from a line or polyline segment with PLAN preview and optional 180Â° flip; ESC-safe error handling.
 CMDS|C:QCS
 PATH|AutoLispLoader/QuickUCS.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/QuickUCS.lsp
@@ -582,7 +582,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|Rectangle with Wipeout.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Draws a rectangle, creates a wipeout from it, and sends the
+DESC|Draws a rectangle, creates a wipeout from it, and sends the wipeout to the back of the draw order.
 CMDS|C:REW
 PATH|AutoLispLoader/Rectangle with Wipeout.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Rectangle with Wipeout.lsp
@@ -590,7 +590,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|RectangleInViewport.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Draws a closed polyline rectangle around the active view or
+DESC|Draws a closed polyline rectangle around the active view or viewport border, accounting for view twist.
 CMDS|C:VBR
 PATH|AutoLispLoader/RectangleInViewport.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/RectangleInViewport.lsp
@@ -598,7 +598,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|RenameBlock.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Renames a selected block to a user-specified name without needing
+DESC|Renames a selected block to a user-specified name without needing to know the current block name.
 CMDS|C:RB
 PATH|AutoLispLoader/RenameBlock.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/RenameBlock.lsp
@@ -614,7 +614,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|REPLACEBLOCK.LSP
 TYPE|lsp
 VERSION|20131013
-DESC|Changes referenced block names of inserts to another definition,
+DESC|Changes referenced block names of inserts to another definition, with attribute sync/delete handling (BRBL shortcut).
 CMDS|C:BKG_REPLACEBLOCK, C:BRBL
 PATH|AutoLispLoader/REPLACEBLOCK.LSP
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/REPLACEBLOCK.LSP
@@ -622,7 +622,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|ReplaceBlock2.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Replaces selected block inserts with another block chosen by
+DESC|Replaces selected block inserts with another block chosen by on-screen pick or by typing the block name.
 CMDS|C:RBLK
 PATH|AutoLispLoader/ReplaceBlock2.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ReplaceBlock2.lsp
@@ -638,7 +638,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|rototxt - rotate text to current ucs.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Rotates selected TEXT and MTEXT to match the current view twist
+DESC|Rotates selected TEXT and MTEXT to match the current view twist angle / UCS orientation.
 CMDS|C:ROV
 PATH|AutoLispLoader/rototxt - rotate text to current ucs.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/rototxt - rotate text to current ucs.lsp
@@ -646,7 +646,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|SaveSelection.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Stores, recalls, or removes named selection sets for reuse during
+DESC|Stores, recalls, or removes named selection sets for reuse during the drawing session.
 CMDS|C:SSS
 PATH|AutoLispLoader/SaveSelection.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SaveSelection.lsp
@@ -654,7 +654,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|ScaleAll.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Globally scales all drawing geometry from a base point and updates
+DESC|Globally scales all drawing geometry from a base point and updates object linetype scales accordingly.
 CMDS|C:SCALEALLANDLTS
 PATH|AutoLispLoader/ScaleAll.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ScaleAll.lsp
@@ -678,7 +678,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|SelectNonContinous.LSP
 TYPE|lsp
 VERSION|1.0
-DESC|Selects lines and curves whose object or ByLayer linetype is not
+DESC|Selects lines and curves whose object or ByLayer linetype is not Continuous.
 CMDS|C:SELECTNONCONT
 PATH|AutoLispLoader/SelectNonContinous.LSP
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SelectNonContinous.LSP
@@ -686,7 +686,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|SelectNumbers.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Selects TEXT/MTEXT objects whose content is purely numeric
+DESC|Selects TEXT/MTEXT objects whose content is purely numeric (allows decimals and negatives).
 CMDS|C:SELECTNUMBERS
 PATH|AutoLispLoader/SelectNumbers.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SelectNumbers.lsp
@@ -702,7 +702,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|SelectSameLengthPoly.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Selects all polylines in the drawing that match the length of a
+DESC|Selects all polylines in the drawing that match the length of a picked polyline (open or closed).
 CMDS|C:SAMELENGTHPOLY
 PATH|AutoLispLoader/SelectSameLengthPoly.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SelectSameLengthPoly.lsp
@@ -710,7 +710,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|SelectSimilarColor.LSP
 TYPE|lsp
 VERSION|1.0
-DESC|Selects all LINE/LWPOLYLINE/POLYLINE entities that match the color
+DESC|Selects all LINE/LWPOLYLINE/POLYLINE entities that match the color of a picked reference line or polyline.
 CMDS|C:SSC
 PATH|AutoLispLoader/SelectSimilarColor.LSP
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SelectSimilarColor.LSP
@@ -718,7 +718,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|SelectSimilarLine.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Selects LINE, ARC, POLYLINE, and LWPOLYLINE entities that match the
+DESC|Selects LINE, ARC, POLYLINE, and LWPOLYLINE entities that match the layer, color, and linetype of a picked reference entity.
 CMDS|C:SDF
 PATH|AutoLispLoader/SelectSimilarLine.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SelectSimilarLine.lsp
@@ -726,7 +726,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|SelectSimilarView.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Runs SELECTSIMILAR on a selection, then keeps only matches whose
+DESC|Runs SELECTSIMILAR on a selection, then keeps only matches whose insertion points fall inside a picked polyline boundary.
 CMDS|C:SSW
 PATH|AutoLispLoader/SelectSimilarView.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SelectSimilarView.lsp
@@ -734,7 +734,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|SelectSimilarVisibilityState.LSP
 TYPE|lsp
 VERSION|1.0
-DESC|Selects all dynamic block references that share the same visibility
+DESC|Selects all dynamic block references that share the same visibility state as a picked dynamic block insert.
 CMDS|C:YY
 PATH|AutoLispLoader/SelectSimilarVisibilityState.LSP
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SelectSimilarVisibilityState.LSP
@@ -742,7 +742,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|SelectText.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Selects TEXT/MTEXT on the current layout whose content matches a
+DESC|Selects TEXT/MTEXT on the current layout whose content matches a search pattern (default Area*,*m2).
 CMDS|C:STT
 PATH|AutoLispLoader/SelectText.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SelectText.lsp
@@ -750,7 +750,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|set attrib style.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Changes text style and width factor of a picked attribute tag across
+DESC|Changes text style and width factor of a picked attribute tag across all open drawings; STYLELIST lists available text styles.
 CMDS|C:CHATTSTYLE, C:CHATT, C:STYLELIST
 PATH|AutoLispLoader/set attrib style.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/set attrib style.lsp
@@ -758,7 +758,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|Set Current Layer.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Sets the current layer from a selection when all selected objects
+DESC|Sets the current layer from a selection when all selected objects share one layer; refuses if multiple layers are selected.
 CMDS|C:CD
 PATH|AutoLispLoader/Set Current Layer.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Set Current Layer.lsp
@@ -766,7 +766,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|SetCurrentLayer.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Opens a live-search WPF dialog of drawing layers and sets the
+DESC|Opens a live-search WPF dialog of drawing layers and sets the chosen layer current (optional object-pick default).
 CMDS|C:SCL
 PATH|AutoLispLoader/SetCurrentLayer.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SetCurrentLayer.lsp
@@ -774,7 +774,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|Set-TableStyle-FontSize.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Updates the current table style font size and cell margins for
+DESC|Updates the current table style font size and cell margins for title, header, and data rows.
 CMDS|C:TABSIZE, C:TEST-ERROR
 PATH|AutoLispLoader/Set-TableStyle-FontSize.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Set-TableStyle-FontSize.lsp
@@ -782,7 +782,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|SLD.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Builds a distribution-board single-line diagram from configured
+DESC|Builds a distribution-board single-line diagram from configured breaker, RCCB, SPD, cable gland, and earthing symbols.
 CMDS|C:SLD
 PATH|AutoLispLoader/SLD.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SLD.lsp
@@ -790,7 +790,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|SocketLayout.LSP
 TYPE|lsp
 VERSION|2.0
-DESC|Estimates socket outlet counts from room boundaries and places
+DESC|Estimates socket outlet counts from room boundaries and places socket blocks along polyline edges (MS 1825 helper, fixed v2).
 CMDS|C:SOCKETLAYOUT
 PATH|AutoLispLoader/SocketLayout.LSP
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SocketLayout.LSP
@@ -798,7 +798,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|StripMtext2 and Match MText.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|STRIPM cleans MText formatting via regex; MATCHM copies format
+DESC|STRIPM cleans MText formatting via regex; MATCHM copies format properties from a source MText to destination MText objects.
 CMDS|C:STRIPM, C:MATCHM
 PATH|AutoLispLoader/StripMtext2 and Match MText.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/StripMtext2 and Match MText.lsp
@@ -806,7 +806,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|SuperDetachR2.lsp
 TYPE|lsp
 VERSION|2.1
-DESC|Removes missing/unreferenced xrefs, images, and datalinks with a
+DESC|Removes missing/unreferenced xrefs, images, and datalinks with a detailed report of each removed reference.
 CMDS|C:SUPERDETACH
 PATH|AutoLispLoader/SuperDetachR2.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SuperDetachR2.lsp
@@ -814,7 +814,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|SuperFlatten 1.1a.lsp
 TYPE|lsp
 VERSION|1.1
-DESC|Flattens selected objects and block definitions to the WCS plane,
+DESC|Flattens selected objects and block definitions to the WCS plane, with options for rename, explodable blocks, and overkill.
 CMDS|C:SUPERFLATTEN, C:SF
 PATH|AutoLispLoader/SuperFlatten 1.1a.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/SuperFlatten 1.1a.lsp
@@ -822,7 +822,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|TADD_total area.LSP
 TYPE|lsp
 VERSION|1.0
-DESC|Live totals of area, perimeter, and length for the pickfirst
+DESC|Live totals of area, perimeter, and length for the pickfirst selection set; TADD starts and TADD-r ends the reactor.
 CMDS|C:TADD, C:TADD-R
 PATH|AutoLispLoader/TADD_total area.LSP
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/TADD_total area.LSP
@@ -830,7 +830,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|TAL - align text to object.LSP
 TYPE|lsp
 VERSION|1.0
-DESC|Aligns selected TEXT vertically or horizontally to a reference
+DESC|Aligns selected TEXT vertically or horizontally to a reference TEXT object's alignment axis.
 CMDS|C:TALIGN
 PATH|AutoLispLoader/TAL - align text to object.LSP
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/TAL - align text to object.LSP
@@ -838,7 +838,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|Text2MtextMask.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Converts TEXT to MText and/or applies background mask and optional
+DESC|Converts TEXT to MText and/or applies background mask and optional text frame with a remembered offset factor.
 CMDS|C:T2TM
 PATH|AutoLispLoader/Text2MtextMask.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Text2MtextMask.lsp
@@ -846,7 +846,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|TextReset to Current Style NUKEM.LSP
 TYPE|lsp
 VERSION|6.0
-DESC|Deep-cleans Text/MText formatting, forces current text style,
+DESC|Deep-cleans Text/MText formatting, forces current text style, resets width/color, flattens Z, and handles locked layers.
 CMDS|C:NUKEM
 PATH|AutoLispLoader/TextReset to Current Style NUKEM.LSP
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/TextReset to Current Style NUKEM.LSP
@@ -854,7 +854,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|timer.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Provides millisecond timer helpers and a CounterLoop demo that
+DESC|Provides millisecond timer helpers and a CounterLoop demo that reports elapsed time after 10000 iterations.
 CMDS|C:COUNTERLOOP
 PATH|AutoLispLoader/timer.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/timer.lsp
@@ -862,7 +862,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|tlen.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Reports the total length of selected lines, arcs, circles,
+DESC|Reports the total length of selected lines, arcs, circles, polylines, splines, and ellipses.
 CMDS|C:TLEN
 PATH|AutoLispLoader/tlen.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/tlen.lsp
@@ -870,7 +870,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|Trim Text Char.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Trims a specified number of characters from the start or end of
+DESC|Trims a specified number of characters from the start or end of selected TEXT and MTEXT objects.
 CMDS|C:TRIMT
 PATH|AutoLispLoader/Trim Text Char.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/Trim Text Char.lsp
@@ -878,7 +878,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|UCSWorldPlan.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Sets UCS to World with plan view, saves UCS named after the
+DESC|Sets UCS to World with plan view, saves UCS named after the drawing, and restores a previously saved UCS.
 CMDS|C:UCSS, C:USAVE, C:URES
 PATH|AutoLispLoader/UCSWorldPlan.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/UCSWorldPlan.lsp
@@ -886,7 +886,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|ucsx90.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Toggles UCS between World and a 90-degree rotation about the
+DESC|Toggles UCS between World and a 90-degree rotation about the X-axis; UX is a short alias.
 CMDS|C:UCSX90, C:UX
 PATH|AutoLispLoader/ucsx90.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ucsx90.lsp
@@ -894,7 +894,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|unformat.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Lee Mac helper that returns a string with all MText formatting
+DESC|Lee Mac helper that returns a string with all MText formatting codes removed; no AutoCAD command is defined.
 CMDS|-
 PATH|AutoLispLoader/unformat.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/unformat.lsp
@@ -902,7 +902,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|ViewportRotatetoRectangle.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Rotates and frames an active layout viewport to align with a
+DESC|Rotates and frames an active layout viewport to align with a picked boundary rectangle's orientation.
 CMDS|C:VPROT
 PATH|AutoLispLoader/ViewportRotatetoRectangle.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ViewportRotatetoRectangle.lsp
@@ -910,7 +910,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|VPtoRect.lsp
 TYPE|lsp
 VERSION|1.0
-DESC|Draws a closed model-space rectangle matching the view extents
+DESC|Draws a closed model-space rectangle matching the view extents of the currently active layout viewport.
 CMDS|C:VPTORECT
 PATH|AutoLispLoader/VPtoRect.lsp
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/VPtoRect.lsp
@@ -918,7 +918,7 @@ URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader
 FILE|ZoomExtentsInAllLayouts-ZAL.LSP
 TYPE|lsp
 VERSION|1.0
-DESC|Zooms extents in every paper-space layout, then restores the
+DESC|Zooms extents in every paper-space layout, then restores the previously current layout tab.
 CMDS|C:ZAL
 PATH|AutoLispLoader/ZoomExtentsInAllLayouts-ZAL.LSP
 URL|https://raw.githubusercontent.com/jiraiya78/maa-autolisp/main/AutoLispLoader/ZoomExtentsInAllLayouts-ZAL.LSP
